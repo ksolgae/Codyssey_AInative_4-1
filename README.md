@@ -1,4 +1,4 @@
-# 汉脉 (HanPulse) — AI 기반 중국어 학습 웹 UI/UX 시안
+# 진성 중국어 — AI 기반 중국어 학습 웹 UI/UX 시안
 
 - **Figma 프로토타입 (보기 권한):** 'https://www.figma.com/design/OSTVwbDkfTHahf6WtWLkNY/%EC%A7%84%EC%84%B1-%EC%A4%91%EA%B5%AD%EC%96%B4-%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85?node-id=0-1&t=bZBd8i7a2IhRFfNV-1'
 - **사용한 AI 도구**
